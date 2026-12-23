@@ -13,7 +13,7 @@
 
   <properties>
     <!-- 3rd Parties -->
-    <reactor.version>3.7.6</reactor.version>
+    <reactor.version>3.8.7</reactor.version>
   </properties>
 
   <dependencies>
